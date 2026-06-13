@@ -1,5 +1,3 @@
-package Q1.Q1
-
 import Q1.Booking
 import Q1.InMemoryRepo
 import Q1.Validator
